@@ -237,7 +237,7 @@ make test
 ```
 
 ```text
-79/79 checks passed for skills/secure-my-app/SKILL.md
+81/81 checks passed for skills/secure-my-app/SKILL.md
 152/152 checks passed
 54/54 checks passed
 ```

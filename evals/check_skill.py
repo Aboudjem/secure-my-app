@@ -323,6 +323,17 @@ def main():
                                                      encoding="utf-8").read()
     corpus = {os.path.basename(path): text, **ref_texts}
 
+    controls = ref_texts.get("references/controls.md", "")
+    v5 = next((row for row in controls.splitlines() if row.startswith("| V5 |")), "")
+    verify = v5.rstrip().rstrip("|").split("|")[-1].lower()
+    checks.append(("V5 VERIFY: match the refusal to a safe log entry and test a valid sign-in",
+                   all(term in verify for term in ("refused", "request id", "no password",
+                                                   "valid sign-in", "succeeds")),
+                   "verify both sign-in outcomes and correlate the log without leaking credentials"))
+    checks.append(("V5 VERIFY: give a recovery step when the log is inaccessible",
+                   "unproven" in verify and "ask" in verify and "redacted" in verify,
+                   "ask for redacted evidence and keep runtime logging UNPROVEN"))
+
     checks.append((f"gate: the third label is {GATE_LABEL!r}", GATE_LABEL in text, ""))
     retired = [f for f, t in corpus.items() if RETIRED_GATE_LABEL in t]
     checks.append((f"gate: the retired label {RETIRED_GATE_LABEL!r} appears nowhere",
