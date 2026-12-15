@@ -15,7 +15,7 @@ description: >-
 argument-hint: "[path, url, or control group to audit]"
 license: MIT
 metadata:
-  version: "0.3.2"
+  version: "0.3.3"
 ---
 
 # secure-my-app

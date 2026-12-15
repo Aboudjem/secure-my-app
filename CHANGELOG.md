@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project uses
 [semantic versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.3] - 2026-12-16
+
+### Changed
+
+- V5 now pairs a refused sign-in with a successful one in a local fixture. If the event log
+  is inaccessible, the check stays `UNPROVEN` and asks the operator for a redacted excerpt.
+
 ## [0.3.2] - 2026-11-17
 
 A shorter first screen, an install line for each agent, and new images. No change to what the skill does.

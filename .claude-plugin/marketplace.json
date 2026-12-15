@@ -11,7 +11,7 @@
       "name": "secure-my-app",
       "source": "./",
       "description": "65 security checks for your app before launch. Each hole comes with its proof, and a fix counts only when its VERIFY output changes.",
-      "version": "0.3.2"
+      "version": "0.3.3"
     }
   ]
 }

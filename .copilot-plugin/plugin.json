@@ -1,6 +1,6 @@
 {
   "name": "secure-my-app",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "65 security checks for your app before launch. Each hole comes with its proof, and a fix counts only when its VERIFY output changes.",
   "author": {
     "name": "Adam Boudjemaa",
